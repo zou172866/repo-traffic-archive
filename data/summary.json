@@ -2,13 +2,13 @@
   "schema_version": 1,
   "owner": "zou172866",
   "archive_repo": "zou172866/repo-traffic-archive",
-  "generated_at_utc": "2026-12-01T19:21:06.492Z",
+  "generated_at_utc": "2026-12-03T00:32:04.492Z",
   "tracking_since": "2026-11-10",
   "active_public_repos": 10,
   "historical_inactive_repos": 0,
   "total_tracked_repos": 10,
-  "total_cumulative_clones": 7924,
-  "total_sum_of_daily_uniques": 5257,
+  "total_cumulative_clones": 8314,
+  "total_sum_of_daily_uniques": 5533,
   "methodology": {
     "source": "GitHub REST API GET /repos/{owner}/{repo}/traffic/clones?per=day",
     "deduplication": "Keyed strictly by UTC date (YYYY-MM-DD); values within the 14-day rolling window are upserted and dates outside the window are retained permanently.",
@@ -28,10 +28,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 21,
-      "cumulative_clones": 4816,
-      "sum_of_daily_uniques": 3310,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 22,
+      "cumulative_clones": 5136,
+      "sum_of_daily_uniques": 3540,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "Antigravity-agy-cmd",
@@ -40,10 +40,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 21,
-      "cumulative_clones": 1934,
-      "sum_of_daily_uniques": 1302,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 22,
+      "cumulative_clones": 1983,
+      "sum_of_daily_uniques": 1331,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "xiaozhi-windows-pc-mcp",
@@ -64,10 +64,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-12",
-      "days_recorded": 19,
-      "cumulative_clones": 221,
-      "sum_of_daily_uniques": 135,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 20,
+      "cumulative_clones": 228,
+      "sum_of_daily_uniques": 141,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "Antigravity-agy-human",
@@ -76,10 +76,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-11",
-      "days_recorded": 20,
-      "cumulative_clones": 150,
-      "sum_of_daily_uniques": 87,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 21,
+      "cumulative_clones": 154,
+      "sum_of_daily_uniques": 90,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "svg-voiced-video-studio",
@@ -88,10 +88,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 21,
-      "cumulative_clones": 110,
-      "sum_of_daily_uniques": 70,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 22,
+      "cumulative_clones": 114,
+      "sum_of_daily_uniques": 73,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "chooselove",
@@ -100,10 +100,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-15",
-      "days_recorded": 16,
+      "days_recorded": 17,
       "cumulative_clones": 105,
       "sum_of_daily_uniques": 51,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "agy-xiaozhi-notifier",
@@ -112,10 +112,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 21,
+      "days_recorded": 22,
       "cumulative_clones": 94,
       "sum_of_daily_uniques": 59,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "agy-allow",
@@ -124,10 +124,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-17",
-      "days_recorded": 14,
-      "cumulative_clones": 29,
-      "sum_of_daily_uniques": 17,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "days_recorded": 15,
+      "cumulative_clones": 35,
+      "sum_of_daily_uniques": 22,
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     },
     {
       "name": "-edge-subtitle-plugin-Edge-",
@@ -136,10 +136,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 21,
+      "days_recorded": 22,
       "cumulative_clones": 23,
       "sum_of_daily_uniques": 18,
-      "last_updated_utc": "2026-12-01T19:21:06.492Z"
+      "last_updated_utc": "2026-12-03T00:32:04.492Z"
     }
   ]
 }
