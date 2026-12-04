@@ -7,9 +7,9 @@
   "active": true,
   "archived": false,
   "tracking_since": "2026-11-15",
-  "cumulative_clones": 105,
-  "sum_of_daily_uniques": 51,
-  "last_updated_utc": "2026-12-03T00:32:04.492Z",
+  "cumulative_clones": 108,
+  "sum_of_daily_uniques": 54,
+  "last_updated_utc": "2026-12-04T03:13:18.810Z",
   "days": {
     "2026-11-15": {
       "count": 0,
@@ -78,6 +78,10 @@
     "2026-12-01": {
       "count": 0,
       "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 3,
+      "uniques": 3
     }
   }
 }
