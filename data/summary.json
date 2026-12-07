@@ -2,13 +2,13 @@
   "schema_version": 1,
   "owner": "zou172866",
   "archive_repo": "zou172866/repo-traffic-archive",
-  "generated_at_utc": "2026-12-06T10:25:30.924Z",
+  "generated_at_utc": "2026-12-07T11:36:03.730Z",
   "tracking_since": "2026-11-10",
   "active_public_repos": 10,
   "historical_inactive_repos": 0,
   "total_tracked_repos": 10,
-  "total_cumulative_clones": 10222,
-  "total_sum_of_daily_uniques": 6643,
+  "total_cumulative_clones": 11007,
+  "total_sum_of_daily_uniques": 6954,
   "methodology": {
     "source": "GitHub REST API GET /repos/{owner}/{repo}/traffic/clones?per=day",
     "deduplication": "Keyed strictly by UTC date (YYYY-MM-DD); values within the 14-day rolling window are upserted and dates outside the window are retained permanently.",
@@ -28,10 +28,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
-      "cumulative_clones": 6659,
-      "sum_of_daily_uniques": 4388,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 27,
+      "cumulative_clones": 7315,
+      "sum_of_daily_uniques": 4632,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "Antigravity-agy-cmd",
@@ -40,10 +40,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
-      "cumulative_clones": 2266,
-      "sum_of_daily_uniques": 1518,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 27,
+      "cumulative_clones": 2377,
+      "sum_of_daily_uniques": 1571,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "xiaozhi-windows-pc-mcp",
@@ -52,10 +52,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
+      "days_recorded": 27,
       "cumulative_clones": 459,
       "sum_of_daily_uniques": 220,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "agy-ignore",
@@ -64,10 +64,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-12",
-      "days_recorded": 24,
-      "cumulative_clones": 256,
-      "sum_of_daily_uniques": 161,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 25,
+      "cumulative_clones": 263,
+      "sum_of_daily_uniques": 167,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "Antigravity-agy-human",
@@ -76,10 +76,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-11",
-      "days_recorded": 25,
-      "cumulative_clones": 170,
-      "sum_of_daily_uniques": 102,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 26,
+      "cumulative_clones": 178,
+      "sum_of_daily_uniques": 107,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "svg-voiced-video-studio",
@@ -88,10 +88,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
+      "days_recorded": 27,
       "cumulative_clones": 128,
       "sum_of_daily_uniques": 81,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "chooselove",
@@ -100,10 +100,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-15",
-      "days_recorded": 21,
+      "days_recorded": 22,
       "cumulative_clones": 114,
       "sum_of_daily_uniques": 60,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "agy-xiaozhi-notifier",
@@ -112,10 +112,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
-      "cumulative_clones": 99,
-      "sum_of_daily_uniques": 64,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 27,
+      "cumulative_clones": 100,
+      "sum_of_daily_uniques": 65,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "agy-allow",
@@ -124,10 +124,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-17",
-      "days_recorded": 19,
+      "days_recorded": 20,
       "cumulative_clones": 46,
       "sum_of_daily_uniques": 29,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     },
     {
       "name": "-edge-subtitle-plugin-Edge-",
@@ -136,10 +136,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 26,
-      "cumulative_clones": 25,
-      "sum_of_daily_uniques": 20,
-      "last_updated_utc": "2026-12-06T10:25:30.924Z"
+      "days_recorded": 27,
+      "cumulative_clones": 27,
+      "sum_of_daily_uniques": 22,
+      "last_updated_utc": "2026-12-07T11:36:03.730Z"
     }
   ]
 }
