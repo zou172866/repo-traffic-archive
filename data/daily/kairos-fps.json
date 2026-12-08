@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "repo": "zou172866/kairos-fps",
+  "name": "kairos-fps",
+  "html_url": "https://github.com/zou172866/kairos-fps",
+  "visibility": "public",
+  "active": true,
+  "archived": false,
+  "tracking_since": "2026-11-24",
+  "cumulative_clones": 48,
+  "sum_of_daily_uniques": 24,
+  "last_updated_utc": "2026-12-08T13:15:43.789Z",
+  "days": {
+    "2026-11-24": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-25": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-26": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-27": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-28": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-29": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-11-30": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-01": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-02": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-03": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-04": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-05": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-06": {
+      "count": 0,
+      "uniques": 0
+    },
+    "2026-12-07": {
+      "count": 48,
+      "uniques": 24
+    }
+  }
+}
