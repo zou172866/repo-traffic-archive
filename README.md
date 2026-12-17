@@ -7,21 +7,21 @@
 ## 统计看板
 
 <!-- TRAFFIC_TABLE:START -->
-- **累计总克隆数（`cumulative_clones`）**：`15,279`
-- **日独立克隆人数累加值（`sum_of_daily_uniques`，仅趋势参考）**：`9,144`
+- **累计总克隆数（`cumulative_clones`）**：`15,671`
+- **日独立克隆人数累加值（`sum_of_daily_uniques`，仅趋势参考）**：`9,288`
 - **纳入统计仓库**：活跃公开仓 `12` 个 / 历史保留仓 `0` 个
-- **统计起始日期（UTC）**：`2026-11-10` ｜ **最近更新（UTC）**：`2026-12-16T13:29:20.911Z`
+- **统计起始日期（UTC）**：`2026-11-10` ｜ **最近更新（UTC）**：`2026-12-17T08:28:54.750Z`
 
 | 仓库 | 状态 | 起始日期 (UTC) | 累计克隆数 | 日独立克隆累加* | 单仓徽章 |
 | --- | --- | :---: | ---: | ---: | :---: |
-| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | Active | 2026-11-10 | 10,346 | 6,219 | ![Antigravity-agy-dart clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-dart.json) |
-| [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) | Active | 2026-11-10 | 3,188 | 1,929 | ![Antigravity-agy-cmd clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-cmd.json) |
-| [xiaozhi-windows-pc-mcp](https://github.com/zou172866/xiaozhi-windows-pc-mcp) | Active | 2026-11-10 | 470 | 229 | ![xiaozhi-windows-pc-mcp clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/xiaozhi-windows-pc-mcp.json) |
+| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | Active | 2026-11-10 | 10,716 | 6,352 | ![Antigravity-agy-dart clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-dart.json) |
+| [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) | Active | 2026-11-10 | 3,207 | 1,937 | ![Antigravity-agy-cmd clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-cmd.json) |
+| [xiaozhi-windows-pc-mcp](https://github.com/zou172866/xiaozhi-windows-pc-mcp) | Active | 2026-11-10 | 472 | 231 | ![xiaozhi-windows-pc-mcp clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/xiaozhi-windows-pc-mcp.json) |
 | [agy-ignore](https://github.com/zou172866/agy-ignore) | Active | 2026-11-12 | 304 | 199 | ![agy-ignore clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-ignore.json) |
 | [kairos-fps](https://github.com/zou172866/kairos-fps) | Active | 2026-11-24 | 252 | 118 | ![kairos-fps clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/kairos-fps.json) |
 | [Antigravity-agy-human](https://github.com/zou172866/Antigravity-agy-human) | Active | 2026-11-11 | 227 | 133 | ![Antigravity-agy-human clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-human.json) |
 | [svg-voiced-video-studio](https://github.com/zou172866/svg-voiced-video-studio) | Active | 2026-11-10 | 138 | 88 | ![svg-voiced-video-studio clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/svg-voiced-video-studio.json) |
-| [chooselove](https://github.com/zou172866/chooselove) | Active | 2026-11-15 | 119 | 65 | ![chooselove clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/chooselove.json) |
+| [chooselove](https://github.com/zou172866/chooselove) | Active | 2026-11-15 | 120 | 66 | ![chooselove clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/chooselove.json) |
 | [agy-xiaozhi-notifier](https://github.com/zou172866/agy-xiaozhi-notifier) | Active | 2026-11-10 | 103 | 68 | ![agy-xiaozhi-notifier clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-xiaozhi-notifier.json) |
 | [agy-allow](https://github.com/zou172866/agy-allow) | Active | 2026-11-17 | 58 | 39 | ![agy-allow clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-allow.json) |
 | [Antigravity-agy-learn](https://github.com/zou172866/Antigravity-agy-learn) | Active | 2026-11-28 | 42 | 30 | ![Antigravity-agy-learn clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-learn.json) |
