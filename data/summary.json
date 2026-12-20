@@ -2,13 +2,13 @@
   "schema_version": 1,
   "owner": "zou172866",
   "archive_repo": "zou172866/repo-traffic-archive",
-  "generated_at_utc": "2026-12-19T07:57:03.843Z",
+  "generated_at_utc": "2026-12-20T08:13:34.587Z",
   "tracking_since": "2026-11-10",
   "active_public_repos": 13,
   "historical_inactive_repos": 0,
   "total_tracked_repos": 13,
-  "total_cumulative_clones": 16080,
-  "total_sum_of_daily_uniques": 9447,
+  "total_cumulative_clones": 16362,
+  "total_sum_of_daily_uniques": 9649,
   "methodology": {
     "source": "GitHub REST API GET /repos/{owner}/{repo}/traffic/clones?per=day",
     "deduplication": "Keyed strictly by UTC date (YYYY-MM-DD); values within the 14-day rolling window are upserted and dates outside the window are retained permanently.",
@@ -28,10 +28,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 38,
-      "cumulative_clones": 11082,
-      "sum_of_daily_uniques": 6479,
-      "last_updated_utc": "2026-12-18T08:19:04.627Z"
+      "days_recorded": 40,
+      "cumulative_clones": 11281,
+      "sum_of_daily_uniques": 6627,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "Antigravity-agy-cmd",
@@ -40,10 +40,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 38,
-      "cumulative_clones": 3229,
-      "sum_of_daily_uniques": 1953,
-      "last_updated_utc": "2026-12-18T08:19:04.627Z"
+      "days_recorded": 39,
+      "cumulative_clones": 3249,
+      "sum_of_daily_uniques": 1970,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "xiaozhi-windows-pc-mcp",
@@ -52,10 +52,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 39,
-      "cumulative_clones": 478,
-      "sum_of_daily_uniques": 234,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "days_recorded": 40,
+      "cumulative_clones": 479,
+      "sum_of_daily_uniques": 235,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "agy-ignore",
@@ -64,10 +64,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-12",
-      "days_recorded": 37,
-      "cumulative_clones": 306,
-      "sum_of_daily_uniques": 201,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "days_recorded": 38,
+      "cumulative_clones": 309,
+      "sum_of_daily_uniques": 204,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "kairos-fps",
@@ -76,10 +76,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-24",
-      "days_recorded": 24,
-      "cumulative_clones": 252,
-      "sum_of_daily_uniques": 118,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "days_recorded": 26,
+      "cumulative_clones": 256,
+      "sum_of_daily_uniques": 122,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "Antigravity-agy-human",
@@ -88,10 +88,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-11",
-      "days_recorded": 38,
+      "days_recorded": 39,
       "cumulative_clones": 232,
       "sum_of_daily_uniques": 137,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "svg-voiced-video-studio",
@@ -100,10 +100,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 39,
+      "days_recorded": 40,
       "cumulative_clones": 141,
       "sum_of_daily_uniques": 90,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "chooselove",
@@ -112,10 +112,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-15",
-      "days_recorded": 34,
-      "cumulative_clones": 121,
-      "sum_of_daily_uniques": 67,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "days_recorded": 35,
+      "cumulative_clones": 122,
+      "sum_of_daily_uniques": 68,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "agy-xiaozhi-notifier",
@@ -136,34 +136,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-17",
-      "days_recorded": 31,
-      "cumulative_clones": 58,
-      "sum_of_daily_uniques": 39,
-      "last_updated_utc": "2026-12-18T08:19:04.627Z"
-    },
-    {
-      "name": "Antigravity-agy-learn",
-      "repo": "zou172866/Antigravity-agy-learn",
-      "html_url": "https://github.com/zou172866/Antigravity-agy-learn",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-11-28",
-      "days_recorded": 21,
-      "cumulative_clones": 45,
-      "sum_of_daily_uniques": 33,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
-    },
-    {
-      "name": "-edge-subtitle-plugin-Edge-",
-      "repo": "zou172866/-edge-subtitle-plugin-Edge-",
-      "html_url": "https://github.com/zou172866/-edge-subtitle-plugin-Edge-",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-11-10",
-      "days_recorded": 38,
-      "cumulative_clones": 32,
-      "sum_of_daily_uniques": 27,
-      "last_updated_utc": "2026-12-18T08:19:04.627Z"
+      "days_recorded": 33,
+      "cumulative_clones": 59,
+      "sum_of_daily_uniques": 40,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     },
     {
       "name": "gemini-lens",
@@ -173,9 +149,33 @@
       "archived": false,
       "tracking_since": "2026-12-05",
       "days_recorded": 15,
-      "cumulative_clones": 0,
-      "sum_of_daily_uniques": 0,
-      "last_updated_utc": "2026-12-19T07:57:03.843Z"
+      "cumulative_clones": 51,
+      "sum_of_daily_uniques": 25,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
+    },
+    {
+      "name": "Antigravity-agy-learn",
+      "repo": "zou172866/Antigravity-agy-learn",
+      "html_url": "https://github.com/zou172866/Antigravity-agy-learn",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-11-28",
+      "days_recorded": 22,
+      "cumulative_clones": 46,
+      "sum_of_daily_uniques": 34,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
+    },
+    {
+      "name": "-edge-subtitle-plugin-Edge-",
+      "repo": "zou172866/-edge-subtitle-plugin-Edge-",
+      "html_url": "https://github.com/zou172866/-edge-subtitle-plugin-Edge-",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-11-10",
+      "days_recorded": 40,
+      "cumulative_clones": 33,
+      "sum_of_daily_uniques": 28,
+      "last_updated_utc": "2026-12-20T08:13:34.587Z"
     }
   ]
 }
