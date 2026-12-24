@@ -2,13 +2,13 @@
   "schema_version": 1,
   "owner": "zou172866",
   "archive_repo": "zou172866/repo-traffic-archive",
-  "generated_at_utc": "2026-12-23T08:49:57.830Z",
+  "generated_at_utc": "2026-12-24T08:53:38.381Z",
   "tracking_since": "2026-11-10",
   "active_public_repos": 17,
   "historical_inactive_repos": 0,
   "total_tracked_repos": 17,
-  "total_cumulative_clones": 22469,
-  "total_sum_of_daily_uniques": 10227,
+  "total_cumulative_clones": 22555,
+  "total_sum_of_daily_uniques": 10270,
   "methodology": {
     "source": "GitHub REST API GET /repos/{owner}/{repo}/traffic/clones?per=day",
     "deduplication": "Keyed strictly by UTC date (YYYY-MM-DD); values within the 14-day rolling window are upserted and dates outside the window are retained permanently.",
@@ -40,10 +40,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 43,
-      "cumulative_clones": 3476,
-      "sum_of_daily_uniques": 2079,
-      "last_updated_utc": "2026-12-23T08:49:57.830Z"
+      "days_recorded": 44,
+      "cumulative_clones": 3542,
+      "sum_of_daily_uniques": 2108,
+      "last_updated_utc": "2026-12-24T08:53:38.381Z"
     },
     {
       "name": "xiaozhi-windows-pc-mcp",
@@ -76,10 +76,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-24",
-      "days_recorded": 28,
-      "cumulative_clones": 259,
-      "sum_of_daily_uniques": 124,
-      "last_updated_utc": "2026-12-22T08:56:38.603Z"
+      "days_recorded": 29,
+      "cumulative_clones": 262,
+      "sum_of_daily_uniques": 126,
+      "last_updated_utc": "2026-12-24T08:53:38.381Z"
     },
     {
       "name": "Antigravity-agy-human",
@@ -112,10 +112,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-15",
-      "days_recorded": 37,
-      "cumulative_clones": 122,
-      "sum_of_daily_uniques": 68,
-      "last_updated_utc": "2026-12-22T08:56:38.603Z"
+      "days_recorded": 38,
+      "cumulative_clones": 125,
+      "sum_of_daily_uniques": 70,
+      "last_updated_utc": "2026-12-24T08:53:38.381Z"
     },
     {
       "name": "agy-xiaozhi-notifier",
@@ -130,6 +130,18 @@
       "last_updated_utc": "2026-12-23T08:49:57.830Z"
     },
     {
+      "name": "LLM-Source-Paper-DeepDive-2026",
+      "repo": "zou172866/LLM-Source-Paper-DeepDive-2026",
+      "html_url": "https://github.com/zou172866/LLM-Source-Paper-DeepDive-2026",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-12-08",
+      "days_recorded": 16,
+      "cumulative_clones": 84,
+      "sum_of_daily_uniques": 55,
+      "last_updated_utc": "2026-12-24T08:53:38.381Z"
+    },
+    {
       "name": "gemini-lens",
       "repo": "zou172866/gemini-lens",
       "html_url": "https://github.com/zou172866/gemini-lens",
@@ -139,18 +151,6 @@
       "days_recorded": 18,
       "cumulative_clones": 83,
       "sum_of_daily_uniques": 45,
-      "last_updated_utc": "2026-12-23T08:49:57.830Z"
-    },
-    {
-      "name": "LLM-Source-Paper-DeepDive-2026",
-      "repo": "zou172866/LLM-Source-Paper-DeepDive-2026",
-      "html_url": "https://github.com/zou172866/LLM-Source-Paper-DeepDive-2026",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-12-08",
-      "days_recorded": 15,
-      "cumulative_clones": 76,
-      "sum_of_daily_uniques": 50,
       "last_updated_utc": "2026-12-23T08:49:57.830Z"
     },
     {
@@ -190,6 +190,18 @@
       "last_updated_utc": "2026-12-23T08:49:57.830Z"
     },
     {
+      "name": "AI-LLM-Portfolio-2026",
+      "repo": "zou172866/AI-LLM-Portfolio-2026",
+      "html_url": "https://github.com/zou172866/AI-LLM-Portfolio-2026",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-12-08",
+      "days_recorded": 15,
+      "cumulative_clones": 45,
+      "sum_of_daily_uniques": 32,
+      "last_updated_utc": "2026-12-24T08:53:38.381Z"
+    },
+    {
       "name": "western-jiahao",
       "repo": "zou172866/western-jiahao",
       "html_url": "https://github.com/zou172866/western-jiahao",
@@ -200,18 +212,6 @@
       "cumulative_clones": 43,
       "sum_of_daily_uniques": 29,
       "last_updated_utc": "2026-12-23T08:49:57.830Z"
-    },
-    {
-      "name": "AI-LLM-Portfolio-2026",
-      "repo": "zou172866/AI-LLM-Portfolio-2026",
-      "html_url": "https://github.com/zou172866/AI-LLM-Portfolio-2026",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-12-08",
-      "days_recorded": 14,
-      "cumulative_clones": 39,
-      "sum_of_daily_uniques": 27,
-      "last_updated_utc": "2026-12-22T08:56:38.603Z"
     },
     {
       "name": "-edge-subtitle-plugin-Edge-",
