@@ -7,30 +7,30 @@
 ## 统计看板
 
 <!-- TRAFFIC_TABLE:START -->
-- **累计总克隆数（`cumulative_clones`）**：`23,676`
-- **日独立克隆人数累加值（`sum_of_daily_uniques`，仅趋势参考）**：`10,810`
+- **累计总克隆数（`cumulative_clones`）**：`23,967`
+- **日独立克隆人数累加值（`sum_of_daily_uniques`，仅趋势参考）**：`10,917`
 - **纳入统计仓库**：活跃公开仓 `17` 个 / 历史保留仓 `0` 个
-- **统计起始日期（UTC）**：`2026-11-10` ｜ **最近更新（UTC）**：`2026-12-27T08:51:14.977Z`
+- **统计起始日期（UTC）**：`2026-11-10` ｜ **最近更新（UTC）**：`2026-12-28T09:50:54.554Z`
 
 | 仓库 | 状态 | 起始日期 (UTC) | 累计克隆数 | 日独立克隆累加* | 单仓徽章 |
 | --- | --- | :---: | ---: | ---: | :---: |
-| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | Active | 2026-11-10 | 17,716 | 7,294 | ![Antigravity-agy-dart clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-dart.json) |
-| [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) | Active | 2026-11-10 | 3,703 | 2,183 | ![Antigravity-agy-cmd clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-cmd.json) |
-| [xiaozhi-windows-pc-mcp](https://github.com/zou172866/xiaozhi-windows-pc-mcp) | Active | 2026-11-10 | 504 | 249 | ![xiaozhi-windows-pc-mcp clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/xiaozhi-windows-pc-mcp.json) |
-| [agy-ignore](https://github.com/zou172866/agy-ignore) | Active | 2026-11-12 | 332 | 219 | ![agy-ignore clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-ignore.json) |
+| [Antigravity-agy-dart](https://github.com/zou172866/Antigravity-agy-dart) | Active | 2026-11-10 | 17,865 | 7,357 | ![Antigravity-agy-dart clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-dart.json) |
+| [Antigravity-agy-cmd](https://github.com/zou172866/Antigravity-agy-cmd) | Active | 2026-11-10 | 3,832 | 2,217 | ![Antigravity-agy-cmd clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-cmd.json) |
+| [xiaozhi-windows-pc-mcp](https://github.com/zou172866/xiaozhi-windows-pc-mcp) | Active | 2026-11-10 | 505 | 250 | ![xiaozhi-windows-pc-mcp clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/xiaozhi-windows-pc-mcp.json) |
+| [agy-ignore](https://github.com/zou172866/agy-ignore) | Active | 2026-11-12 | 334 | 220 | ![agy-ignore clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-ignore.json) |
 | [kairos-fps](https://github.com/zou172866/kairos-fps) | Active | 2026-11-24 | 266 | 130 | ![kairos-fps clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/kairos-fps.json) |
-| [Antigravity-agy-human](https://github.com/zou172866/Antigravity-agy-human) | Active | 2026-11-11 | 244 | 146 | ![Antigravity-agy-human clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-human.json) |
-| [svg-voiced-video-studio](https://github.com/zou172866/svg-voiced-video-studio) | Active | 2026-11-10 | 159 | 101 | ![svg-voiced-video-studio clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/svg-voiced-video-studio.json) |
+| [Antigravity-agy-human](https://github.com/zou172866/Antigravity-agy-human) | Active | 2026-11-11 | 246 | 148 | ![Antigravity-agy-human clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-human.json) |
+| [svg-voiced-video-studio](https://github.com/zou172866/svg-voiced-video-studio) | Active | 2026-11-10 | 161 | 102 | ![svg-voiced-video-studio clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/svg-voiced-video-studio.json) |
 | [chooselove](https://github.com/zou172866/chooselove) | Active | 2026-11-15 | 125 | 70 | ![chooselove clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/chooselove.json) |
-| [agy-xiaozhi-notifier](https://github.com/zou172866/agy-xiaozhi-notifier) | Active | 2026-11-10 | 114 | 76 | ![agy-xiaozhi-notifier clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-xiaozhi-notifier.json) |
+| [agy-xiaozhi-notifier](https://github.com/zou172866/agy-xiaozhi-notifier) | Active | 2026-11-10 | 115 | 77 | ![agy-xiaozhi-notifier clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-xiaozhi-notifier.json) |
 | [LLM-Source-Paper-DeepDive-2026](https://github.com/zou172866/LLM-Source-Paper-DeepDive-2026) | Active | 2026-12-08 | 93 | 62 | ![LLM-Source-Paper-DeepDive-2026 clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/LLM-Source-Paper-DeepDive-2026.json) |
 | [gemini-lens](https://github.com/zou172866/gemini-lens) | Active | 2026-12-05 | 89 | 49 | ![gemini-lens clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/gemini-lens.json) |
 | [LLM-Staff-Interview-2026](https://github.com/zou172866/LLM-Staff-Interview-2026) | Active | 2026-12-08 | 81 | 50 | ![LLM-Staff-Interview-2026 clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/LLM-Staff-Interview-2026.json) |
-| [agy-allow](https://github.com/zou172866/agy-allow) | Active | 2026-11-17 | 66 | 45 | ![agy-allow clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-allow.json) |
-| [Antigravity-agy-learn](https://github.com/zou172866/Antigravity-agy-learn) | Active | 2026-11-28 | 52 | 39 | ![Antigravity-agy-learn clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-learn.json) |
+| [agy-allow](https://github.com/zou172866/agy-allow) | Active | 2026-11-17 | 67 | 46 | ![agy-allow clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/agy-allow.json) |
+| [Antigravity-agy-learn](https://github.com/zou172866/Antigravity-agy-learn) | Active | 2026-11-28 | 53 | 40 | ![Antigravity-agy-learn clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/Antigravity-agy-learn.json) |
 | [AI-LLM-Portfolio-2026](https://github.com/zou172866/AI-LLM-Portfolio-2026) | Active | 2026-12-08 | 49 | 34 | ![AI-LLM-Portfolio-2026 clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/AI-LLM-Portfolio-2026.json) |
 | [western-jiahao](https://github.com/zou172866/western-jiahao) | Active | 2026-12-07 | 44 | 30 | ![western-jiahao clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/western-jiahao.json) |
-| [-edge-subtitle-plugin-Edge-](https://github.com/zou172866/-edge-subtitle-plugin-Edge-) | Active | 2026-11-10 | 39 | 33 | ![-edge-subtitle-plugin-Edge- clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/-edge-subtitle-plugin-Edge-.json) |
+| [-edge-subtitle-plugin-Edge-](https://github.com/zou172866/-edge-subtitle-plugin-Edge-) | Active | 2026-11-10 | 42 | 35 | ![-edge-subtitle-plugin-Edge- clones](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/zou172866/repo-traffic-archive/main/badges/-edge-subtitle-plugin-Edge-.json) |
 
 > \* `sum_of_daily_uniques` 为各 UTC 自然日 `uniques` 之和，不可解释为跨日去重后的历史总人数；权威累积总数请以 `cumulative_clones` 为准。
 <!-- TRAFFIC_TABLE:END -->
