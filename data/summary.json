@@ -2,13 +2,13 @@
   "schema_version": 1,
   "owner": "zou172866",
   "archive_repo": "zou172866/repo-traffic-archive",
-  "generated_at_utc": "2026-12-30T09:22:43.660Z",
+  "generated_at_utc": "2026-12-31T09:28:22.259Z",
   "tracking_since": "2026-11-10",
   "active_public_repos": 18,
   "historical_inactive_repos": 0,
   "total_tracked_repos": 18,
-  "total_cumulative_clones": 24665,
-  "total_sum_of_daily_uniques": 11261,
+  "total_cumulative_clones": 25251,
+  "total_sum_of_daily_uniques": 11464,
   "methodology": {
     "source": "GitHub REST API GET /repos/{owner}/{repo}/traffic/clones?per=day",
     "deduplication": "Keyed strictly by UTC date (YYYY-MM-DD); values within the 14-day rolling window are upserted and dates outside the window are retained permanently.",
@@ -28,10 +28,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
-      "cumulative_clones": 18133,
-      "sum_of_daily_uniques": 7517,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 51,
+      "cumulative_clones": 18422,
+      "sum_of_daily_uniques": 7617,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "Antigravity-agy-cmd",
@@ -40,10 +40,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
-      "cumulative_clones": 4129,
-      "sum_of_daily_uniques": 2312,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 51,
+      "cumulative_clones": 4375,
+      "sum_of_daily_uniques": 2381,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "xiaozhi-windows-pc-mcp",
@@ -52,10 +52,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
+      "days_recorded": 51,
       "cumulative_clones": 510,
       "sum_of_daily_uniques": 255,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "agy-ignore",
@@ -64,10 +64,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-12",
-      "days_recorded": 48,
-      "cumulative_clones": 335,
-      "sum_of_daily_uniques": 221,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 49,
+      "cumulative_clones": 343,
+      "sum_of_daily_uniques": 226,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "kairos-fps",
@@ -76,10 +76,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-24",
-      "days_recorded": 36,
-      "cumulative_clones": 268,
-      "sum_of_daily_uniques": 132,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 37,
+      "cumulative_clones": 271,
+      "sum_of_daily_uniques": 133,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "Antigravity-agy-human",
@@ -88,10 +88,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-11",
-      "days_recorded": 49,
-      "cumulative_clones": 247,
-      "sum_of_daily_uniques": 149,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 50,
+      "cumulative_clones": 255,
+      "sum_of_daily_uniques": 154,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "svg-voiced-video-studio",
@@ -100,10 +100,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
+      "days_recorded": 51,
       "cumulative_clones": 167,
       "sum_of_daily_uniques": 104,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "agy-xiaozhi-notifier",
@@ -112,10 +112,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
+      "days_recorded": 51,
       "cumulative_clones": 136,
       "sum_of_daily_uniques": 92,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "chooselove",
@@ -124,10 +124,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-15",
-      "days_recorded": 45,
-      "cumulative_clones": 127,
-      "sum_of_daily_uniques": 72,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 46,
+      "cumulative_clones": 129,
+      "sum_of_daily_uniques": 74,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "gemini-lens",
@@ -136,10 +136,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-12-05",
-      "days_recorded": 25,
-      "cumulative_clones": 93,
-      "sum_of_daily_uniques": 53,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 26,
+      "cumulative_clones": 94,
+      "sum_of_daily_uniques": 54,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "LLM-Source-Paper-DeepDive-2026",
@@ -148,10 +148,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-12-08",
-      "days_recorded": 22,
-      "cumulative_clones": 93,
-      "sum_of_daily_uniques": 62,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 23,
+      "cumulative_clones": 94,
+      "sum_of_daily_uniques": 63,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "LLM-Staff-Interview-2026",
@@ -160,34 +160,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-12-08",
-      "days_recorded": 22,
-      "cumulative_clones": 81,
-      "sum_of_daily_uniques": 50,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
-    },
-    {
-      "name": "western-jiahao",
-      "repo": "zou172866/western-jiahao",
-      "html_url": "https://github.com/zou172866/western-jiahao",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-12-07",
       "days_recorded": 23,
-      "cumulative_clones": 74,
-      "sum_of_daily_uniques": 49,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
-    },
-    {
-      "name": "agy-allow",
-      "repo": "zou172866/agy-allow",
-      "html_url": "https://github.com/zou172866/agy-allow",
-      "active": true,
-      "archived": false,
-      "tracking_since": "2026-11-17",
-      "days_recorded": 43,
-      "cumulative_clones": 67,
-      "sum_of_daily_uniques": 46,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "cumulative_clones": 83,
+      "sum_of_daily_uniques": 52,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "workless",
@@ -196,10 +172,34 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-12-15",
-      "days_recorded": 15,
-      "cumulative_clones": 59,
-      "sum_of_daily_uniques": 36,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 16,
+      "cumulative_clones": 81,
+      "sum_of_daily_uniques": 49,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
+    },
+    {
+      "name": "western-jiahao",
+      "repo": "zou172866/western-jiahao",
+      "html_url": "https://github.com/zou172866/western-jiahao",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-12-07",
+      "days_recorded": 24,
+      "cumulative_clones": 75,
+      "sum_of_daily_uniques": 50,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
+    },
+    {
+      "name": "agy-allow",
+      "repo": "zou172866/agy-allow",
+      "html_url": "https://github.com/zou172866/agy-allow",
+      "active": true,
+      "archived": false,
+      "tracking_since": "2026-11-17",
+      "days_recorded": 44,
+      "cumulative_clones": 67,
+      "sum_of_daily_uniques": 46,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "Antigravity-agy-learn",
@@ -208,10 +208,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-28",
-      "days_recorded": 32,
-      "cumulative_clones": 54,
-      "sum_of_daily_uniques": 41,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 33,
+      "cumulative_clones": 55,
+      "sum_of_daily_uniques": 42,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "AI-LLM-Portfolio-2026",
@@ -220,10 +220,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-12-08",
-      "days_recorded": 22,
-      "cumulative_clones": 50,
-      "sum_of_daily_uniques": 35,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 23,
+      "cumulative_clones": 51,
+      "sum_of_daily_uniques": 36,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     },
     {
       "name": "-edge-subtitle-plugin-Edge-",
@@ -232,10 +232,10 @@
       "active": true,
       "archived": false,
       "tracking_since": "2026-11-10",
-      "days_recorded": 50,
-      "cumulative_clones": 42,
-      "sum_of_daily_uniques": 35,
-      "last_updated_utc": "2026-12-30T09:22:43.660Z"
+      "days_recorded": 51,
+      "cumulative_clones": 43,
+      "sum_of_daily_uniques": 36,
+      "last_updated_utc": "2026-12-31T09:28:22.259Z"
     }
   ]
 }
