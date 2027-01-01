@@ -9,7 +9,7 @@
   "tracking_since": "2026-11-15",
   "cumulative_clones": 129,
   "sum_of_daily_uniques": 74,
-  "last_updated_utc": "2026-12-31T09:28:22.259Z",
+  "last_updated_utc": "2027-01-01T09:49:18.867Z",
   "days": {
     "2026-11-15": {
       "count": 0,
@@ -194,6 +194,10 @@
     "2026-12-30": {
       "count": 2,
       "uniques": 2
+    },
+    "2026-12-31": {
+      "count": 0,
+      "uniques": 0
     }
   }
 }
